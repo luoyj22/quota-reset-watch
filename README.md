@@ -7,7 +7,7 @@
 ## 复制给桌面 Codex
 
 ```text
-请用 $skill-installer 从 https://github.com/luoyj22/quota-reset-watch/tree/main/skills/quota-reset-watch 安装 quota-reset-watch。先阅读 SKILL.md 和 references/setup.md，检查联网、定时任务和微信桌面控制能力。指导我建群，核对唯一的微信群「Ai通知」。我授权仅向该群发一条安装测试和后续额度提醒。验证投递后启用每半小时检查和北京时间每天20:00日报，无变化静默。已有配置先复用，避免重复任务。最后告诉我哪些步骤已验证。
+请用 $skill-installer 从 https://github.com/luoyj22/quota-reset-watch/tree/main/skills/quota-reset-watch 安装 quota-reset-watch。先阅读 SKILL.md 和 references/setup.md，检查联网、定时任务和微信桌面控制能力。指导我建群，核对唯一的微信群「Ai通知」。我授权仅向该群发一条安装测试和后续额度提醒，确认仅我一人时在每晚日报附上我的周额度余量及重置倒计时。验证投递后启用每半小时检查和北京时间每天20:00日报，无变化静默。已有配置先复用，避免重复任务。最后告诉我哪些步骤已验证。
 ```
 
 也可[下载 Skill 压缩包](https://github.com/luoyj22/quota-reset-watch/releases/latest/download/quota-reset-watch.zip)，把文件交给具备本地文件权限的 Codex，让它解压到 `$CODEX_HOME/skills/`（默认 `~/.codex/skills/`），然后执行上面的配置步骤。若未加载，重启 Codex 后发送「使用 $quota-reset-watch 继续安装」。
@@ -25,6 +25,10 @@
 > （示例，实际消息附一条公告链接）
 
 没有预告时，每晚只发一条「明天没有官方奖励公告。监控正常，按需使用即可。」附一个查看链接。手动重置券单独提示领取方式和有效期。
+
+## 周额度到期提醒
+
+经授权后，个人单人群每晚多一行，例如「Codex 周额度剩 42%，明早 09:00 重置，约 13 小时，建议今晚优先用。」安装后可直接说“开启个人周额度日报”。支持 Python 3.9+ 读取当前 Codex 线程的近期用量，也可核对已登录的本人用量面板。其他产品需有独立周额度数据。多人群不展示个人用量。脚本仅本地读取，日报内容会交给代理并发送到授权群。
 
 ## 运行条件
 
