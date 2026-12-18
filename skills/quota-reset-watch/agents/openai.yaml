@@ -1,0 +1,4 @@
+interface:
+  display_name: "额度重置雷达"
+  short_description: "每半小时检查官方额度奖励和重置预告，及时通过微信提醒"
+  default_prompt: "使用 $quota-reset-watch 配置微信额度提醒并检查定时任务。"
