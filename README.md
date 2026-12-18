@@ -2,15 +2,25 @@
 
 在官方额外重置前提醒你安排剩余额度。支持 GPT/Codex、Gemini App/Pro 和 Antigravity 内的 Gemini。中文 Codex Skill。
 
-**每半小时检查 · 有变化立即微信提醒 · 每晚 20:00 报平安**
+**默认每小时检查 · 有变化立即微信提醒 · 每晚 20:00 报平安**
 
 ## 复制给桌面 Codex
 
 ```text
-请用 $skill-installer 从 https://github.com/luoyj22/quota-reset-watch/tree/main/skills/quota-reset-watch 安装 quota-reset-watch。先阅读 SKILL.md 和 references/setup.md，检查联网、定时任务和微信桌面控制能力。指导我建群，核对唯一的微信群「Ai通知」。我授权仅向该群发一条安装测试和后续额度提醒，确认仅我一人时在每晚日报附上我的周额度余量及重置倒计时。验证投递后启用每半小时检查和北京时间每天20:00日报，无变化静默。已有配置先复用，避免重复任务。最后告诉我哪些步骤已验证。
+请用 $skill-installer 从 https://github.com/luoyj22/quota-reset-watch/tree/main/skills/quota-reset-watch 安装 quota-reset-watch。先阅读 SKILL.md 和 references/setup.md，检查联网、定时任务和微信桌面控制能力。指导我建群，核对唯一的微信群「Ai通知」。我授权仅向该群发一条安装测试和后续额度提醒，确认仅我一人时在每晚日报附上我的周额度余量及重置倒计时。验证投递后启用默认每小时检查和北京时间每天20:00日报，无变化静默。已有配置先复用，避免重复任务。最后告诉我哪些步骤已验证。
 ```
 
 也可[下载 Skill 压缩包](https://github.com/luoyj22/quota-reset-watch/releases/latest/download/quota-reset-watch.zip)，把文件交给具备本地文件权限的 Codex，让它解压到 `$CODEX_HOME/skills/`（默认 `~/.codex/skills/`），然后执行上面的配置步骤。若未加载，重启 Codex 后发送「使用 $quota-reset-watch 继续安装」。
+
+## 调整检查频率
+
+| 间隔 | 检查时间 | 每天次数 |
+| --- | --- | --- |
+| 1 小时（默认） | 每个整点 | 24 |
+| 30 分钟 | 每小时整点和半点 | 48 |
+| 2 小时 | 偶数整点 | 12 |
+
+告诉 Codex「把额度雷达改成每 30 分钟检查一次」「改为每 2 小时检查一次」或「恢复默认每小时检查」。三档都保留每晚 20:00 的一次日报。安装时未指定则默认每小时，升级保留已有选择。
 
 ## 手机微信只需准备一次
 
@@ -32,6 +42,6 @@
 
 ## 运行条件
 
-需要能联网检索、运行本地定时任务并操作微信的桌面代理。普通网页聊天仅能阅读说明。电脑需在线、微信已登录，界面投递时桌面需解锁。任务可能占用前台并消耗模型额度，每天计划检查 48 次。公告可能与重置同时发布，无法保证提前收到。无需提供微信密码、Cookie 或 API 密钥。
+需要能联网检索、运行本地定时任务并操作微信的桌面代理。普通网页聊天仅能阅读说明。电脑需在线、微信已登录，界面投递时桌面需解锁。任务可能占用前台并消耗模型额度，默认每天计划检查 24 次。公告可能与重置同时发布，无法保证提前收到。无需提供微信密码、Cookie 或 API 密钥。
 
 [查看运行规则](skills/quota-reset-watch/SKILL.md) · [安装与停用](skills/quota-reset-watch/references/setup.md) · [官方 Skill 安装器](https://github.com/openai/skills/tree/main/skills/.system/skill-installer)
